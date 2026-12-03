@@ -3,7 +3,7 @@ Security policy
 
 **Do not report security vulnerabilities through public GitHub issues.**
 Instead, you can report security vulnerabilities using [our security page],
-or send them by email to security+ntpd-rs@trifectatech.com.
+or send them by email to security+ntpd-rs@trifectatech.org.
 
 Please include as much of the following information as possible:
 
